@@ -1,0 +1,164 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #e6f0ff;
+  margin: 0;
+}
+
+.app-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+/* Dashboard latéral */
+.dashboard {
+  width: 250px;
+  background-color: #4f46e5;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dashboard .logo {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.dashboard h2 {
+  margin: 0 0 10px 0;
+}
+
+.history-list {
+  width: 100%;
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+.history-message {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 6px 10px;
+  margin: 5px 0;
+  border-radius: 10px;
+  font-size: 0.85rem;
+}
+
+.history-message.user {
+  text-align: right;
+}
+
+.history-message.bot {
+  text-align: left;
+}
+
+/* Chat principal */
+.chat-container {
+  flex-grow: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  text-align: center;
+  color: #4f46e5;
+}
+
+.slogan {
+  text-align: center;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+/* Zone de chat */
+.chat-box {
+  flex-grow: 1;
+  border: 1px solid #ddd;
+  padding: 15px;
+  overflow-y: auto;
+  background-color: #f9faff;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+/* Loader */
+.loader {
+  font-style: italic;
+  color: #555;
+  margin: 5px 0;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+/* Messages */
+.user-message {
+  text-align: right;
+  background-color: #d1e7dd;
+  margin: 5px 0;
+  padding: 10px 15px;
+  border-radius: 20px 20px 0 20px;
+  display: inline-block;
+  max-width: 75%;
+  word-wrap: break-word;
+  animation: fadeIn 0.3s ease;
+}
+
+.bot-message {
+  text-align: left;
+  background-color: #f8d7da;
+  margin: 5px 0;
+  padding: 10px 15px;
+  border-radius: 20px 20px 20px 0;
+  display: inline-block;
+  max-width: 75%;
+  word-wrap: break-word;
+  position: relative;
+  animation: fadeIn 0.3s ease;
+}
+
+.bot-icon {
+  font-size: 1.3rem;
+  margin-right: 6px;
+}
+
+/* Input */
+.input-area {
+  display: flex;
+  justify-content: space-between;
+}
+
+input[type="text"] {
+  width: 80%;
+  padding: 12px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 18%;
+  border-radius: 50%;
+  border: none;
+  background-color: #4f46e5;
+  color: white;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button:hover {
+  background-color: #3730a3;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
